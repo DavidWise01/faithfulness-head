@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-FAITHFULNESS_HEAD",
+  "name": "FAITHFULNESS HEAD · FTH",
+  "universe": "THE RULES OF ATTRACTION",
+  "moniker": "⟦FAITHFULNESS HEAD · FTH:faithfulness-head:4511cf⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "4511cf60d1638be3e9f79f15500fa35e8894fdd1daa35de7afb5354e89d0a21b",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1172,
+    "prev": "8b2c8d39b06e803d0add961f949f8ef583efc16f8bae3088cbbf80ce9db04b5c",
+    "link": "c2a10452c8605ab0f0c039368ff1b80871fb54fe2d0c2203f9705272d9f7eca0",
+    "head": "fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
